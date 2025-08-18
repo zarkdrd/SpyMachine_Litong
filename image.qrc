@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/touming.png</file>
+        <file>image/MobilePay.png</file>
+        <file>image/Pay.gif</file>
+        <file>image/TakeCard.gif</file>
+        <file>image/TakeTicket.gif</file>
+        <file>image/HelpKey.gif</file>
+        <file>image/PushKey.gif</file>
+        <file>image/InsertCard.gif</file>
+        <file>image/TakeEtc.gif</file>
+        <file>image/bk4.png</file>
+        <file>image/bk3.png</file>
+        <file>image/bk2.png</file>
+        <file>image/bk1.png</file>
+        <file>image/BanTouMing.png</file>
+    </qresource>
+</RCC>
